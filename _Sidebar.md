@@ -1,5 +1,5 @@
 [Home](home)  
 [Installation](installation)  
 [Usage](usage)  
-[Windowing](windowing)
-[GPU](gpu)
+[Windowing](windowing)  
+[GPU](gpu)  
