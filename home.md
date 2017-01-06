@@ -1,6 +1,6 @@
 NUS_engine is a 3d game engine
 
 ---
-[Installation](Installation)
+[Installation](installation)
 ---
 [Usage](usage)
