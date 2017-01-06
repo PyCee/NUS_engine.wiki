@@ -1,4 +1,1 @@
-hihihihi  
-  
-  
-hihihihi
+[Home](https://github.com/PyCee/NUS_engine/wiki/Home)
